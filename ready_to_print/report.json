@@ -1,0 +1,126 @@
+{
+  "source_volume_mm3": 3227.9999267159296,
+  "anchor_warp": {
+    "tip_gap_mm": [
+      5.015450542921286,
+      6.082176290542657
+    ],
+    "max_crown_shift_mm": 0.0,
+    "trunk_centers_mm": [
+      -3.9244820875748947,
+      4.145995436444168
+    ]
+  },
+  "wet_scale": 1.1363636363636365,
+  "uniform_scale": 1.0604364151810524,
+  "wet_length_mm": 28.86363636363636,
+  "wet_volume_mm3": 3849.3494220413645,
+  "equator": {
+    "model_y_mm": 10.043181818182168,
+    "radius_mm": 9.269387010725138,
+    "above_margin_mm": 1.859987158070453e-05,
+    "below_margin_mm": 0.0,
+    "above_len_mm": 4.388636363636012,
+    "below_len_mm": 24.47500000000035
+  },
+  "mouth_bbox_mm": [
+    -8.754225336877399,
+    8.754440746114721,
+    -8.7903989190828,
+    8.791073463502018
+  ],
+  "block_dims_mm": {
+    "block_w": 52.0,
+    "block_d": 52.0,
+    "h_lower": 34.5,
+    "h_upper": 16.5,
+    "below_len_mm": 24.47500000000035,
+    "center": [
+      0.00010770461866105308,
+      0.00033727220960866333
+    ],
+    "pin_off_x": 21.5
+  },
+  "clamps": {
+    "groove_halfwidths_mm": [
+      2.0,
+      4.0
+    ],
+    "groove_depth_mm": 2.0,
+    "groove_offset_y_mm": 17.0,
+    "clamp_z_mm": [
+      -34.5,
+      3.0
+    ],
+    "reg_pin_x_mm": [
+      20.0,
+      -20.0
+    ],
+    "reg_pin_center_z_mm": -22.0
+  },
+  "release_base_a_0.25mm_mm3": 8.347252,
+  "release_base_b_0.25mm_mm3": 8.282958,
+  "release_base_a_1.0mm_mm3": 27.625281,
+  "release_base_b_1.0mm_mm3": 25.583856,
+  "release_base_a_3.0mm_mm3": 15.91776,
+  "release_base_b_3.0mm_mm3": 14.665133,
+  "release_upper_0.25mm_mm3": 0.000539,
+  "release_upper_1.0mm_mm3": 0.0,
+  "release_upper_3.0mm_mm3": 0.0,
+  "upper_reverse_taper_mm": 0.0,
+  "base_seated_interference_mm3": 0.0,
+  "base_apart_no_clamps_mm3": 0.0,
+  "clamp_minus_fit_mm3": 0.0,
+  "clamp_minus_insert_5.0mm_mm3": 0.0,
+  "clamp_minus_insert_15.0mm_mm3": 0.0,
+  "clamp_minus_insert_25.0mm_mm3": 0.0,
+  "clamp_minus_insert_33.0mm_mm3": 0.0,
+  "clamp_plus_fit_mm3": 0.0,
+  "clamp_plus_insert_5.0mm_mm3": 0.0,
+  "clamp_plus_insert_15.0mm_mm3": 0.0,
+  "clamp_plus_insert_25.0mm_mm3": 0.0,
+  "clamp_plus_insert_33.0mm_mm3": 0.0,
+  "clamp_spread_b_mm3": 13.132,
+  "clamp_spread_a_mm3": 13.132,
+  "base_shear_0.75mm_mm3": 431.1892,
+  "base_cavity_fit_mm3": -0.0,
+  "closed_interference_mm3": 0.0,
+  "base_a_size_mm": [
+    52.0,
+    36.0,
+    40.5
+  ],
+  "base_a_volume_mm3": 42472.9,
+  "base_b_size_mm": [
+    52.0,
+    32.0,
+    40.5
+  ],
+  "base_b_volume_mm3": 42247.1,
+  "upper_size_mm": [
+    52.0,
+    64.0,
+    16.5
+  ],
+  "upper_volume_mm3": 41069.1,
+  "base_a_overhang_area_mm2": 106.33,
+  "base_a_overhang_channel_bridges_mm2": 103.29,
+  "base_a_overhang_outside_markers_mm2": 3.04,
+  "base_b_overhang_area_mm2": 184.47,
+  "base_b_overhang_channel_bridges_mm2": 181.88,
+  "base_b_overhang_outside_markers_mm2": 2.6,
+  "upper_overhang_area_mm2": 229.67,
+  "upper_overhang_channel_bridges_mm2": 229.67,
+  "upper_overhang_outside_markers_mm2": 0.0,
+  "clay_charge_mm3": 4157.3,
+  "sleeve_bore_mm": 17.43,
+  "exports": [
+    "base_a_print.stl",
+    "base_b_print.stl",
+    "clamp_print.stl",
+    "upper_print.stl",
+    "sleeve.stl",
+    "pusher.stl",
+    "tooth_master_preview.stl"
+  ]
+}
